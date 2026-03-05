@@ -95,7 +95,7 @@ class _FlashLessonsHomePageState extends State<FlashLessonsHomePage> {
       });
     } on FirebaseFunctionsException catch (e) {
       setState(() {
-        _lessonText = 'Error fetching lesson: \${e.message}';
+        _lessonText = 'Error fetching lesson: ${e.message}';
       });
     } catch (_) {
       setState(() {
