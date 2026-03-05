@@ -97,7 +97,7 @@ class _FlashLessonsHomePageState extends State<FlashLessonsHomePage> {
       setState(() {
         _lessonText = 'Error fetching lesson: \${e.message}';
       });
-    } catch (e) {
+    } catch (_) {
       setState(() {
         _lessonText = 'An unexpected error occurred.';
       });
@@ -145,7 +145,7 @@ class _FlashLessonsHomePageState extends State<FlashLessonsHomePage> {
                         }
                       });
                     },
-                    selectedColor: Colors.blue.withOpacity(0.2),
+                    selectedColor: Colors.blue.withValues(alpha: 0.2),
                     checkmarkColor: Colors.blue,
                   );
                 }).toList(),
